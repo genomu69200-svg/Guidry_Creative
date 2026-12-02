@@ -248,7 +248,7 @@
 
             pdfjsLib.getDocument(pdfUrl).promise.then(function(pdf) {
                 container.innerHTML = '';
-                var numPages = pdf.numPages - 1;
+                var numPages = pdf.numPages;
 
                 // Render every page at the same width, side by side in a
                 // single row. Canvases are inserted before the loading
